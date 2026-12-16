@@ -8,7 +8,7 @@
 <!-- Sobre -->
 ### Sobre mim
 
-- 🎓 **Engenheiro de Software**
+- 🎓 **Engenheiro de Software** em formação
 - 💻 Interesse em **Desenvolvimento Full Stack**
 - 🗄️ Experiência acadêmica em **dados**: bancos relacionais, SQL, dados geográficos e dashboards
 - 🎮 Entusiasta de **produção de jogos**: crio um jogo mobile de ritmo, do design das telas ao código 
