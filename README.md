@@ -1,65 +1,55 @@
-<!-- Typing SVG -->
-<p align="center">
-<a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com/?color=007acc&size=35&center=true&vCenter=true&width=1000&lines=Ol%C3%A1,+eu+sou+o+Guilherme+Basilio;Engenheiro+de+Software+em+gradua%C3%A7%C3%A3o;Desenvolvedor+Full+Stack;Backend,+Frontend+e+Dados;Seja+bem-vindo!+:%29">
-</a>
-</p>
+<p align="right">Português · <a href="./README.en.md">English</a></p>
 
-<!-- Sobre -->
-### Sobre mim
+<img src="./assets/hero-pt.svg" width="100%" alt="Guilherme Basilio · Full Stack &amp; Mobile Developer · UI/UX · UNWAKE Studio">
 
-- 🎓 **Engenheiro de Software** em formação
-- 💻 Interesse em **Desenvolvimento Full Stack**
-- 🗄️ Experiência acadêmica em **dados**: bancos relacionais, SQL, dados geográficos e dashboards
-- 🎮 Entusiasta de **produção de jogos**: crio um jogo mobile de ritmo, do design das telas ao código 
-- 🎨 Base sólida em **design**, que ajuda a construir interfaces criativas e claras - UX/UI
-- 🤝 Experiência com **Git**, **metodologias ágeis** e trabalho em equipe
+## Sobre mim
 
-<!-- Skills Section -->
-### Backend
+Estudo Engenharia de Software na **Universidade Católica de Brasília (UCB)**. Desenvolvo aplicativos com React Native e APIs com NestJS. No UniCarona, uso dados geográficos para representar trajetos entre a universidade e a cidade.
 
-![Java](https://img.shields.io/badge/-Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/-Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/-SQL-007acc?style=for-the-badge&logo=databricks&logoColor=white)
-![Prisma](https://img.shields.io/badge/-Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white)
+Na **UNWAKE Studio**, crio jogos para Android. Gosto de acompanhar uma ideia desde o primeiro protótipo no Figma até o momento em que o jogador toca na tela e recebe uma resposta.
 
-### Frontend e Mobile
+## Projetos em destaque
 
-![React Native](https://img.shields.io/badge/-React%20Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+<table>
+<tr>
+<td align="center" valign="top" width="50%"><a href="https://github.com/O-Gui/unicarona-projeto#readme"><strong>UniCarona</strong></a></td>
+<td align="center" valign="top" width="50%"><a href="https://github.com/O-Gui/six-seven-aura-farming#readme"><strong>Six Seven: Aura Farming</strong></a></td>
+</tr>
+<tr>
+<td align="center" valign="top" width="50%"><a href="https://github.com/O-Gui/unicarona-projeto#readme"><img src="./assets/unicarona.png" width="178" alt="Tela de login do UniCarona"></a></td>
+<td align="center" valign="top" width="50%"><a href="https://github.com/O-Gui/six-seven-aura-farming#readme"><img src="./assets/six-seven.gif" width="178" alt="Partida de Six Seven em duas pistas"></a></td>
+</tr>
+<tr>
+<td align="left" valign="top" width="50%">Estudantes com trajetos parecidos podem combinar uma carona até o campus. Trabalho na API e no armazenamento dos pontos de partida e destino com PostGIS.</td>
+<td align="left" valign="top" width="50%">Neste jogo de ritmo para Android, o jogador precisa acertar 51% das notas em duas pistas para passar de fase. Desenhei as telas no Figma e implementei as mecânicas.</td>
+</tr>
+<tr>
+<td align="center" valign="top" width="50%"><sub>React Native · NestJS · Prisma · PostgreSQL</sub></td>
+<td align="center" valign="top" width="50%"><sub>Expo · TypeScript · Reanimated · Zustand</sub></td>
+</tr>
+</table>
 
-### Jogos
+## Tecnologias e ferramentas
 
-Na **UNWAKE Studio**, desenvolvo [**Six Seven: Aura Farming**](https://github.com/O-Gui/six-seven-aura-farming#readme), um jogo de ritmo para Android. O jogador acompanha a música em duas pistas e precisa acertar pelo menos 51% das notas para passar de fase.
+| Área | Tecnologias |
+| --- | --- |
+| 📱 Frontend & Mobile | React Native · TypeScript · JavaScript · Expo |
+| ⚙️ Backend | NestJS · Prisma · Java · Python |
+| 🗄️ Banco de dados | PostgreSQL · PostGIS · MySQL · SQL |
+| 📊 Dados e BI | Power BI · Excel |
+| 🎨 Design | Figma · UI/UX |
+| 🛠️ Ferramentas | Git · GitHub · VS Code · Docker |
 
-- **Meu trabalho:** desenho as mecânicas, prototipo as telas no Figma e implemento o jogo.
-- **Stack:** React Native, Expo, TypeScript, Reanimated, Zustand e Expo Haptics
+## Atividade no GitHub
 
-![React Native](https://img.shields.io/badge/-React%20Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Expo](https://img.shields.io/badge/-Expo-000020?style=for-the-badge&logo=expo&logoColor=white)
-![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Android](https://img.shields.io/badge/-Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
+<img src="./assets/stats-pt.svg" width="100%" alt="Repositórios públicos, estrelas, contribuições, sequência mais longa e linguagens">
 
-### Dados
+<img src="./assets/activity.svg" width="100%" alt="Animação de uma cobra percorrendo o calendário de contribuições">
 
-![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
-![PostGIS](https://img.shields.io/badge/-PostGIS-4A7BA6?style=for-the-badge&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/-MySQL%20%2F%20Workbench-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Power BI](https://img.shields.io/badge/-Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![Excel](https://img.shields.io/badge/-Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+<sub>Contribuições e maior sequência nos últimos 365 dias. As porcentagens representam o volume de código por linguagem nos meus repositórios públicos, excluindo forks.</sub>
 
-### Ferramentas
+## Contato
 
-![VS Code](https://img.shields.io/badge/-VS%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-![Git](https://img.shields.io/badge/-Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/-GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+<a href="https://www.linkedin.com/in/oguilherme-basilio/"><img src="./assets/linkedin.svg" height="40" alt="LinkedIn"></a>
 
-
-### Projeto em destaque
-
-[**UniCarona**](https://github.com/O-Gui/unicarona-projeto#readme) conecta estudantes que fazem trajetos semelhantes. No projeto, trabalho na API e nos dados geográficos.
-
-- **Mobile:** React Native com Expo
-- **Backend e dados:** NestJS, Prisma e PostgreSQL com PostGIS
-
-<!-- Footer -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=007acc&height=120&section=footer"/>
+<img src="./assets/waves.svg" width="100%" alt="">

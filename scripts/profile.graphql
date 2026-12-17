@@ -1,0 +1,11 @@
+query {
+  user(login:"O-Gui") {
+    repositories(first:100, privacy:PUBLIC, ownerAffiliations:[OWNER], isFork:false, orderBy:{field:PUSHED_AT,direction:DESC}) {
+      totalCount
+      nodes { stargazerCount languages(first:10,orderBy:{field:SIZE,direction:DESC}) { edges { size node { name } } } }
+    }
+    contributionsCollection {
+      contributionCalendar { weeks { contributionDays { date contributionCount } } }
+    }
+  }
+}
