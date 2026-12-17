@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 148">
+<defs><linearGradient id="bg" x2="1" y2="0.4"><stop stop-color="#07172f"/><stop offset="1" stop-color="#0a3458"/></linearGradient>
+<pattern id="dots" width="17" height="17" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1" fill="#62baff" opacity=".32"/></pattern></defs>
+<style>
+.role{opacity:0;animation:write 16s infinite}
+@keyframes write{0%{opacity:1;clip-path:inset(0 100% 0 0)}7%,22%{opacity:1;clip-path:inset(0)}25%,100%{opacity:0;clip-path:inset(0)}}
+@media(prefers-reduced-motion:reduce){.role{animation:none}.fixed{opacity:1}}
+</style>
+<rect width="900" height="148" rx="17" fill="url(#bg)"/>
+<rect x="609" y="4" width="279" height="136" fill="url(#dots)"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="7">
+<path d="M749 48l-28 26 28 26M821 48l28 26-28 26" stroke="#58a6ff"/>
+<path d="M798 32l-26 84" stroke="#49d9ef"/></g>
+<text x="36" y="44" fill="#6fe1f4" font-family="Consolas,monospace" font-size="17" letter-spacing="3">O-GUI  /  BRASÍLIA • BR</text>
+<text class="role fixed" style="animation-delay:0s" x="34" y="102" font-family="Segoe UI,Arial,sans-serif" font-weight="700" font-size="37" fill="#f6fbff">Hi, I&#x27;m Guilherme Basilio!</text>
+<text class="role " style="animation-delay:4s" x="34" y="102" font-family="Segoe UI,Arial,sans-serif" font-weight="700" font-size="37" fill="#f6fbff">Full Stack &amp; Mobile Developer</text>
+<text class="role " style="animation-delay:8s" x="34" y="102" font-family="Segoe UI,Arial,sans-serif" font-weight="700" font-size="37" fill="#f6fbff">UI/UX Designer</text>
+<text class="role " style="animation-delay:12s" x="34" y="102" font-family="Segoe UI,Arial,sans-serif" font-weight="700" font-size="37" fill="#f6fbff">Game Developer @ UNWAKE Studio</text>
+</svg>
