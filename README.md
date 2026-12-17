@@ -29,10 +29,10 @@
 
 ### Jogos
 
-**Game Developing** :  jogos mobile, pelo **UNWAKE STUDIO**.
+Na **UNWAKE Studio**, desenvolvo [**Six Seven: Aura Farming**](https://github.com/O-Gui/six-seven-aura-farming#readme), um jogo de ritmo para Android. O jogador acompanha a música em duas pistas e precisa acertar pelo menos 51% das notas para passar de fase.
+
+- **Meu trabalho:** desenho as mecânicas, prototipo as telas no Figma e implemento o jogo.
 - **Stack:** React Native, Expo, TypeScript, Reanimated, Zustand e Expo Haptics
-- **Produção:** do gaming design das mecânicas do jogo até ao desing das telas no Figma e código!  
-- **Plataforma:** Android
 
 ![React Native](https://img.shields.io/badge/-React%20Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Expo](https://img.shields.io/badge/-Expo-000020?style=for-the-badge&logo=expo&logoColor=white)
@@ -56,7 +56,8 @@
 
 ### Projeto em destaque
 
-**UniCarona**: aplicativo de caronas universitárias.
+[**UniCarona**](https://github.com/O-Gui/unicarona-projeto#readme) conecta estudantes que fazem trajetos semelhantes. No projeto, trabalho na API e nos dados geográficos.
+
 - **Mobile:** React Native com Expo
 - **Backend e dados:** NestJS, Prisma e PostgreSQL com PostGIS
 
